@@ -1,0 +1,14 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{background:#0f172a;color:white}
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;padding:20px 8%;background:#111827}
+nav ul{display:flex;gap:20px;list-style:none}
+nav a{color:white;text-decoration:none}
+.hero{min-height:100vh;display:flex;justify-content:space-between;align-items:center;padding:100px 8%;background:linear-gradient(135deg,#0f172a,#1e1b4b,#4f46e5)}
+.left h1{font-size:80px}
+.badge{background:rgba(255,255,255,.15);padding:10px 18px;border-radius:30px}
+.right img{width:320px;height:320px;object-fit:cover;border-radius:50%;border:5px solid white}
+.btn{display:inline-block;margin-top:20px;padding:12px 22px;background:white;color:#4f46e5;text-decoration:none;border-radius:10px}
+.ghost{background:transparent;color:white;border:1px solid white}
+section{padding:80px 8%}
+h2{margin-bottom:20px}
+.card{background:#1f2937;padding:20px;border-radius:15px;margin:15px 0}
